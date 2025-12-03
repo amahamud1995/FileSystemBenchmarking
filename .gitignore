@@ -1,0 +1,11 @@
+# env
+*.idea
+*.venv
+.DS_Store
+*pycache/
+
+# project
+*logs/
+*graphs/
+data/
+results/
